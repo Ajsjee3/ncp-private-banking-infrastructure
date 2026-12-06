@@ -16,3 +16,29 @@ screenshots/
 *.csv
 *.log
 .DS_Store
+
+# Default deny for this documentation-only public portfolio.
+# A new file requires explicit review and an exact-path exception below.
+# Existing tracked files must still be checked before each commit.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/architecture.md
+!/docs/troubleshooting.md
+!/docs/validation.md
+!/docs/evidence.md
+!/docs/publication-check.md
+!/docs/public/
+!/docs/public/architecture.png
+!/docs/public/presentation.pdf
+!/screenshots/
+!/screenshots/README.md
+!/screenshots/public/
+!/screenshots/public/network.png
+!/screenshots/public/servers.png
+!/screenshots/public/load-balancer.png
+!/screenshots/public/peering.png
+!/screenshots/public/security.png
+!/screenshots/public/secure-access.png
+!/screenshots/public/integration-test.png
