@@ -17,7 +17,7 @@ screenshots/
 *.log
 .DS_Store
 
-# Default deny for this documentation-only public portfolio.
+# Default deny for this public portfolio and its reviewed synthetic examples.
 # A new file requires explicit review and an exact-path exception below.
 # Existing tracked files must still be checked before each commit.
 *
@@ -42,3 +42,12 @@ screenshots/
 !/screenshots/public/security.png
 !/screenshots/public/secure-access.png
 !/screenshots/public/integration-test.png
+!/examples/
+!/examples/validation/
+!/examples/validation/README.md
+!/examples/validation/mock_service.py
+!/examples/validation/check_service.py
+!/examples/validation/test_validation.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/validate-examples.yml
